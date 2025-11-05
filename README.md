@@ -178,5 +178,3 @@ census-data-analysis/
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome!
 
----
-**Northeastern University | IE6600 Computation and Visualization | 2024**
